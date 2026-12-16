@@ -311,4 +311,4 @@ Conversemos antes de firmar.
 
 ---
 
-*Santiago Orbe Cajiao — Doctor en Jurisprudencia, PUCE. Especialista en Dirección de Empresas, UASB. Fundador de AKUERDOS Soluciones Jurídicas, Quito, Ecuador.*
+*Santiago Orbe Cajiao — Doctor en Jurisprudencia, PUCE. Especialista en Dirección de Empresas, UASB. Fundador de Akuerdos Abogados, Quito, Ecuador.*
